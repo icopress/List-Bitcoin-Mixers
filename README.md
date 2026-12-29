@@ -45,6 +45,9 @@ But no matter what information you see online, be skeptical! In this particular 
 | [JustMix](https://justmix.io/)     | 2026    | 5% | 0.001 - 50 BTC | [Yes](http://u3hjapejx4z4xhlt2xe4os73b44zd2taragn3qt4dmssvkpsbwfvmpid.onion/) | [Altcointalk](https://www.altcoinstalks.com/index.php?topic=346249.0) | No rating |
 | [Bmix.io](https://bmix.io/)     | 2025    | 5% | 0.001 - 50 BTC | [Yes](http://bmixxxxfocq25rhv3bv5xfbmdcdgc4bdt455cc3qe3gt5evufllf36id.onion/) | [Altcointalk](https://www.altcoinstalks.com/index.php?topic=336066) | [Low Risk](https://www.altcoinstalks.com/index.php?topic=336066.msg1955024#msg1955024) |
 | [Mixerdream](https://mixerdream.com/)     | 2022    | 5% | 0.001 - 50 BTC | [Yes](http://ipyg3uxi25nxq3qvo7we26o5s6irencdkndv7orbxibzgbuhjmgnafad.onion/) | [Altcointalk](https://www.altcoinstalks.com/index.php?topic=323873) | [Low Risk](https://www.altcoinstalks.com/index.php?topic=323873.msg1839577#msg1839577) |
+| [Owlmix](https://owlmix.cc/)     | 2026    | 7% | ETH | [Yes](http://owlmixbku7h2ir56i77gd643gjhfrqsqpjxnmpkoy4mdlimma4nif5id.onion/) | [Altcointalk](https://www.altcoinstalks.com/index.php?topic=346637) | No rating |
+| [Mixero](https://mixero.io/)     | 2022    | 5% | 0.001 - 10 BTC | [Yes](http://mixeroyubx5g5yxaucsxcd767vn2lnujuuz2dh53quwabukhrok2ekid.onion/) | [Altcointalk](https://www.altcoinstalks.com/index.php?topic=312906.0) | No rating |
+| [Coinomize](https://coinomize.biz/)     | 2020    | 5% | 0.003 - 10 BTC | [Yes](http://coino2q64k4fg3lkjsnhjeydzwykw22a56u5nf2rdfzkjuy3jbwvypqd.onion/) | [Altcointalk](https://www.altcoinstalks.com/index.php?topic=312735.0) | No rating |
 | [Thormixer](https://thormixer.io/)     | 2023    | 5% | 0.001 - 50 BTC | [Yes](http://63tcvr7j5gju24emo3ygbxmezqmg7z2zyby27n647jmu4uzcosiduzid.onion/) | [Altcointalk](https://www.altcoinstalks.com/index.php?topic=315199.0) | [Low Risk](https://www.altcoinstalks.com/index.php?topic=315199.msg1582572#msg1582572) |
 | [Bitxer.io](https://www.bitxer.io/)     | 2026    | 4-5% | 0.003 - 50 BTC | [Yes](https://diqv32nkt3npxxhmb32wm3halrynjvuyp7f2mom6nsogds6ws2tkxbqd.onion/) | [Altcointalk](https://www.altcoinstalks.com/index.php?topic=342473) | No rating |
 | [Wmix.to](https://wmix.to/)     | 2026    | 5% | 0.001 - 50 BTC | [Yes](http://wmixerdmg2ugsrnae5roeedq2qxtly5cbcmr57iqbpcetyfb4fs2txad.onion/) | [Altcointalk](https://www.altcoinstalks.com/index.php?topic=345877) | No rating |
@@ -55,12 +58,8 @@ But no matter what information you see online, be skeptical! In this particular 
 | [Ginger Wallet](https://gingerwallet.io/)     | 2024    | 0.3% | 0.01 - 10 BTC | No | [Bitcointalk](https://bitcointalk.org/index.php?topic=5501302.0) | No rating |
 | [Anonymixer](https://anonymixer.com/)     | 2020    | 3% | 0.001 - 10 BTC | [Yes](http://btcmixer2e3pkn64eb5m65un5nypat4mje27er4ymltzshkmujmxlmyd.onion/) | [Bitcointalk](https://bitcointalk.org/index.php?topic=5269927.0) | No rating|
 | [Mixtura](https://mixtura.money/)     | 2021    | 5% | 0.001 - 50 BTC | [Yes](http://3lqpiyzlqudwxiizx6uecc6z5zr6vvxidyi6inuducc7lilsdem2mlqd.onion/) | No | No rating|
-| [Mixero](https://mixero.io/)     | 2022    | 5% | 0.001 - 10 BTC | [Yes](http://mixeroyubx5g5yxaucsxcd767vn2lnujuuz2dh53quwabukhrok2ekid.onion/) | [Altcointalk](https://www.altcoinstalks.com/index.php?topic=312906.0) | No rating |
-| [Coinomize](https://coinomize.biz/)     | 2020    | 5% | 0.003 - 10 BTC | [Yes](http://coino2q64k4fg3lkjsnhjeydzwykw22a56u5nf2rdfzkjuy3jbwvypqd.onion/) | [Altcointalk](https://www.altcoinstalks.com/index.php?topic=312735.0) | No rating |
 | [Mixy](https://mixy.money/)     | 2022    | 5% | 0.001 - 50 BTC | [Yes](http://nlljgev5y27bajfoq7os2t6qv27y24hzpnvkmfjevhz4eg5ddbrciyid.onion/) | [Altcointalk](https://www.altcoinstalks.com/index.php?topic=314442.0) | No rating |
-| [TrustMixer](https://trustmixer.io/)     | 2025    | 5% | 0.001 - 50 BTC | [Yes](http://syucyrzphe2rgbdjqkk2weznaf2p2vfmo7iw3vpnt3afx4lxykts6hyd.onion/) | [Altcointalk](https://www.altcoinstalks.com/index.php?topic=332510.0) | No rating |
-| [Owlmix](https://owlmix.cc/)     | 2026    | 7% | ETH | [Yes](http://owlmixbku7h2ir56i77gd643gjhfrqsqpjxnmpkoy4mdlimma4nif5id.onion/) | [Altcointalk](https://www.altcoinstalks.com/index.php?topic=346637) | No rating |
-| [JoinMarket](https://github.com/JoinMarket-Org/joinmarket-clientserver)     | 2015    | 0.5-1% | 0.001 - 10 BTC | No | [Bitcointalk](https://bitcointalk.org/index.php?topic=919116.0) | No rating |
+
 
 <h4 align="center">
     Data is tracked in real time: site status, activity in threads, year of creation, commission, AML status.
