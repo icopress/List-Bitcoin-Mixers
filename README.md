@@ -20,7 +20,7 @@
 </p>
 
 <h4 align="center">
-    Bitcoin Mixers Registry: Last Updated 18/08/2026
+    Bitcoin Mixers Registry: Last Updated 29/12/2026
 </h4>
 
 ## Best Bitcoin Mixers in 2026?
@@ -32,7 +32,7 @@ If you enter a phrase like “Best Bitcoin Mixer” you'll come across a dozen s
 - [BitList](https://bitlist.co/) also [Verify PGP Letter](https://bitlist.co/pgp)- The list was created by a Bitcointalk user. Data is tracked in real time: site status, activity in discussion threads of these mixers, year of creation, commission, hashtags, **AML status**.
 - [BitMixList](https://bitmixlist.org/) - The site has a minimalistic interface, very good wiki page, year of creation, clearnet, tor, withdraw fee, mixing Fee. There is also a function for checking letters of guarantee.
 - [List on Bitcointalk](https://bitcointalk.org/index.php?topic=2827109.0) by **LeGaulois** - "2026 List Bitcoin Mixers Bitcoin Tumblers Websites" (Read 40100 times).
-- [List on Altcointalk](https://www.altcoinstalks.com/index.php?topic=315215.0) by **examplens** - "LIST / Bitcoin mixers & Tumbler services" (Read 44,000 times).
+- [List on Altcointalk](https://www.altcoinstalks.com/index.php?topic=315215.0) by **examplens** - "LIST / Bitcoin mixers & Tumbler services" (Read 59,000 times).
 
 But no matter what information you see online, be skeptical! In this particular case, the resources mentioned are in the official [Bitcoin Wiki](https://en.bitcoin.it/wiki/Bitcoin_mixer#See_Also) (BitList & BitMixList). And if these aggregators do not have the Bitcoin mixer that you came across, then you should not trust such a mixer.
 
